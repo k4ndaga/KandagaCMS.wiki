@@ -1,0 +1,103 @@
+## VueJS Configuration
+
+### Gem Dependency
+1. Add `webpack` Gemfile
+```ruby
+gem 'webpacker', '~> 3.0'
+```
+
+#### Webpack Installation 
+2. Running installation `webpack`
+```ruby
+bundle exec rake webpacker:install   # Rails < 5.0
+bundle exec rails webpacker:install  # Rails >= 5.0
+```
+
+#### VueJS Installation
+3. Running vuejs installation
+```ruby
+bundle exec rake webpacker:install:vue   # Rails < 5.0
+bundle exec rails webpacker:install:vue  # Rails >= 5.0
+```
+
+#### Webpack Configuration
+4. Configure `webpack` at `config/webpacker.yml`
+```yaml
+# Note: You must restart bin/webpack-dev-server for changes to take effect
+
+default: &default
+  source_path: app/javascript
+  source_entry_path: packs
+  public_output_path: packs
+  cache_path: tmp/cache/webpacker
+
+  # Additional paths webpack should lookup modules
+  # ['app/assets', 'engine/foo/app/assets']
+  resolved_paths: [
+    'app/assets',
+    'vendor/assets'
+  ]
+
+  # Reload manifest.json on all requests so we reload latest compiled packs
+  cache_manifest: false
+
+  extensions:
+    - .coffee
+    - .erb
+    - .js
+    - .jsx
+    - .ts
+    - .vue
+    - .sass
+    - .scss
+    - .css
+    - .png
+    - .svg
+    - .gif
+    - .jpeg
+    - .jpg
+    - .ttf
+    - .woff
+    - .woff2
+        
+
+development:
+  <<: *default
+  compile: true
+
+  # Reference: https://webpack.js.org/configuration/dev-server/
+  dev_server:
+    https: false
+    host: localhost
+    port: 3035
+    public: localhost:3035
+    hmr: false
+    # Inline should be set to true if using HMR
+    inline: true
+    overlay: true
+    compress: true
+    disable_host_check: true
+    use_local_ip: false
+    quiet: false
+    headers:
+      'Access-Control-Allow-Origin': '*'
+    watch_options:
+      ignored: /node_modules/
+
+
+test:
+  <<: *default
+  compile: true
+
+  # Compile test packs to a separate directory
+  public_output_path: packs-test
+
+production:
+  <<: *default
+
+  # Production depends on precompilation of packs prior to booting for performance.
+  compile: false
+
+  # Cache manifest.json for performance
+  cache_manifest: true
+```
