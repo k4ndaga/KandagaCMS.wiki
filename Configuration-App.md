@@ -1,10 +1,5 @@
 ## Configuration
 
-### Generate Public-Key (**without password**)
-```
-/usr/bin/ssh-keygen -t rsa -b 4096 -C "kandagacms.io@gmail.com" -f $HOME/.ssh/id_rsa -q -N "";
-```
-
 ### Rails Configuration
 1. Clone this repository
 
