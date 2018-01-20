@@ -1,0 +1,26 @@
+Kandaga Platform
+------------------
+* Logo "Kandaga"
+Font: Raleway Bold
+Size: 280px
+Color: 
+  - #dc3519 "Kan"
+  - #f5b22a "daga"
+
+* Logo: "Content Management System (CMS)"
+Font: Roboto Slab Bold
+Size: 68px
+Color:
+  - #000000
+  
+* Logo: "Community Application Platform"
+Font: Roboto Slab Bold
+Size: 72px
+Color:
+  - #000000
+
+* Logo: "Kandaga Platform Application"
+Font: Roboto Slab Bold
+Size: 80px
+Color:
+  - #000000
