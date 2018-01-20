@@ -5,8 +5,6 @@
 
 - [[Home]]
 - [[Roadmap]]
-- [[Migration]]
-- [[Maintenance]]
 
 ### Configurations
 - [[Configuration]]
@@ -22,12 +20,15 @@
 - [[Nginx-Unicorn]]
 - [[Logrotate]]
 
+### Database
+- [[Migration]]
+- [[Maintenance]]
+
 ### Deployments
-- [[Dashboard-Deploy]]
 - [[Deploy]]
 - [[Deployment-Dashboard]]
-- [[Deployment-Folder-Structure]]
 - [[Deployment-Process]]
+- [[Deployment-Folder-Structure]]
 - [[Deploy-Preinstall]]
 
 ### Logs
