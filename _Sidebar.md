@@ -5,6 +5,10 @@
 
 - [[Home]]
 - [[Roadmap]]
+- [[Migration]]
+- [[Maintenance]]
+
+### Configurations
 - [[Configuration]]
 - [[Configuration-Crontab]]
 - [[Configuration-Fstab]]
@@ -17,21 +21,27 @@
 - [[Nginx-Puma]]
 - [[Nginx-Unicorn]]
 - [[Logrotate]]
-- [[Logs]]
-- [[Migration]]
+
+### Deployments
 - [[Dashboard-Deploy]]
 - [[Deploy]]
 - [[Deployment-Dashboard]]
 - [[Deployment-Folder-Structure]]
 - [[Deployment-Process]]
 - [[Deploy-Preinstall]]
+
+### Logs
+- [[Logs]]
+
+### Services
 - [[Service-GCM]]
 - [[Service-MongoDB]]
 - [[Service-Puma]]
 - [[Service-Redis]]
 - [[Service-Sidekiq]]
 - [[Service-Unicorn]]
-- [[Maintenance]]
+
+### Test Unit
 - [[Test-Unit]]
 
 ### Help
