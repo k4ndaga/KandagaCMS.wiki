@@ -25,8 +25,8 @@
 - [[Maintenance]]
 
 ### Deployments
-- [[Deploy]]
 - [[Deployment-Dashboard]]
+- [[Deployment-Configuration]]
 - [[Deployment-Process]]
 - [[Deployment-Folder-Structure]]
 - [[Deploy-Preinstall]]
