@@ -20,5 +20,8 @@ KandagaCMS is Rails Content Management System
 ## Version
 [**Latest**](https://github.com/k4ndaga/KandagaCMS/blob/master/VERSION)
 
+## Wiki Documents
+[**Index Page**](Index)
+
 ## License
 [**MIT License**](https://github.com/k4ndaga/KandagaCMS/blob/master/LICENSE)
