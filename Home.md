@@ -14,14 +14,14 @@ KandagaCMS is Rails Content Management System
 * Automation Test API
 * Automation Deploy
 
+## Wiki Documents
+[**Index Page**](Index)
+
 ## Changelog
 [**Log history**](https://github.com/k4ndaga/KandagaCMS/blob/master/CHANGELOG)
 
 ## Version
 [**Latest**](https://github.com/k4ndaga/KandagaCMS/blob/master/VERSION)
-
-## Wiki Documents
-[**Index Page**](Index)
 
 ## License
 [**MIT License**](https://github.com/k4ndaga/KandagaCMS/blob/master/LICENSE)
